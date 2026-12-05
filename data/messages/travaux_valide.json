@@ -1,0 +1,6 @@
+﻿{
+  "event_type": "roadworks",
+  "description": "Travaux de réfection de la chaussée, voie de gauche fermée.",
+  "zone": "Avenue fictive des Tests, carrefour B",
+  "severity": "medium"
+}

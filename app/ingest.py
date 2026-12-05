@@ -13,6 +13,7 @@ from app import config
 from app.vectorstore import get_vectorstore
 
 SUPPORTED = {".pdf", ".md", ".txt"}
+EXCLUDED_FILES = {"sources.md", "readme.md"}  # registre des sources et documentation : pas du contenu à interroger
 BATCH_SIZE = 50
 
 
@@ -21,7 +22,7 @@ def load_documents(docs_dir=config.DOCS_DIR):
     docs = []
     for path in sorted(Path(docs_dir).glob("*")):
         suffix = path.suffix.lower()
-        if suffix not in SUPPORTED:
+        if suffix not in SUPPORTED or path.name.lower() in EXCLUDED_FILES:
             continue
         if suffix == ".pdf":
             for number, page in enumerate(PdfReader(str(path)).pages, start=1):

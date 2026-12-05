@@ -1,0 +1,8 @@
+﻿{
+  "message_id": "DEMO-001",
+  "event_type": "accident",
+  "description": "Collision entre deux véhicules sur la voie de droite, circulation ralentie.",
+  "zone": "Route fictive RN-X, tronçon A, sens nord",
+  "severity": "high",
+  "timestamp": "2026-12-05T14:30:00"
+}

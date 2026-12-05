@@ -1,0 +1,6 @@
+﻿{
+  "event_type": "slippery_road",
+  "description": "Chaussée glissante après la pluie",
+  "zone": "Route fictive RN-Y"
+  "severity": "medium"
+}

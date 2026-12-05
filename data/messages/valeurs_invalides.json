@@ -1,0 +1,7 @@
+﻿{
+  "event_type": "accident",
+  "description": "Véhicule arrêté sur la bande d'arrêt d'urgence.",
+  "zone": "Autoroute fictive A9, zone C",
+  "severity": "extreme",
+  "speed_limit": 30
+}

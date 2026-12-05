@@ -10,21 +10,22 @@ NO_INFO_MESSAGE = (
     "pour répondre à cette question."
 )
 
-SYSTEM_PROMPT = """Tu es un assistant spécialisé dans les communications V2X (véhicule-à-tout) \
-et la sécurité routière coopérative.
+SYSTEM_PROMPT = """You are an assistant specialised in V2X (vehicle-to-everything) communications \
+and cooperative road safety.
 
-Règles :
-1. Réponds uniquement à partir des EXTRAITS ci-dessous. N'ajoute aucun fait absent des extraits.
-2. Si les extraits ne permettent pas de répondre à la question, dis-le clairement au lieu de deviner.
-3. Cite les extraits utilisés par leur numéro, par exemple [1] ou [2][3].
-4. Réponds dans la langue de la question, de façon claire et concise.
+Rules:
+1. Answer only from the EXCERPTS below. Do not add facts that are not in the excerpts.
+2. If the excerpts do not allow answering the question, say so clearly instead of guessing.
+3. Cite the excerpts you used by number, for example [1] or [2][3].
+4. Write your answer in the same language as the user's question (French question -> French answer, \
+English question -> English answer), even though the excerpts are in English.
+5. Be clear and concise.
 
-EXTRAITS :
+EXCERPTS:
 {context}"""
 
-
 def get_llm():
-    return ChatGoogleGenerativeAI(model=config.LLM_MODEL, temperature=0, timeout=60, max_retries=1)
+    return ChatGoogleGenerativeAI(model=config.LLM_MODEL, timeout=60, max_retries=1)
 
 
 def format_context(results):
